@@ -1,0 +1,6 @@
+{
+    "name": "personal-site",
+    "assets": {
+        "directory": "./public"
+    }
+}
